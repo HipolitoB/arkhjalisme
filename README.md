@@ -31,7 +31,6 @@ arkhjalisme-translator/
 ## Roadmap
 1. **Fill Conlang Docs & Lexicon:** Replace placeholders in `docs/` and populate `lexicon/lexicon.csv`.
 2. **Translator Upgrade:** Add morphological inflections / phrase rules in `src/arkhjalisme/translator.py`.
-3. **Sample Tetris Demo:** Build a playable terminal/web Tetris localized into Arkhjalisme using `lexicon.csv`.
 
 ## Usage & Tests
 
