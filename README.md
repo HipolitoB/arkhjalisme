@@ -1,48 +1,17 @@
 # Arkhjalisme Language & Translator
 
-Constructed language (**Arkhjalisme**) documentation, structured lexicon, English-to-Arkhjalisme word/phrase translator CLI, and upcoming sample Tetris localization demo.
-
-> [!NOTE]
-> This repository is an organized, test-verified scaffold ready for your original Arkhjalisme phonology, grammar rules, and vocabulary. Sample lexicon entries marked `EXAMPLE` are placeholders to verify the translator & tests until you paste your real words.
+Constructed language (**Arkhjalisme / ⲀⲣϦⲓⲁⲗⲓⲥϦⲓⲙⲉ**) documentation, structured dictionary, corpus, and Python English-to-Arkhjalisme CLI translator.
 
 ## Repository Layout
-
-```text
-arkhjalisme-translator/
-├── README.md
-├── LICENSE
-├── .gitignore
-├── docs/
-│   ├── phonology.md                 # Consonant/vowel inventory & phonotactics template
-│   ├── orthography.md               # Writing system, Romanization & punctuation
-│   ├── grammar.md                   # Word order, morphology, tense/aspect & cases
-│   └── history_and_worldbuilding.md # Setting, speakers & etymological notes
-├── lexicon/
-│   └── lexicon.csv                  # Canonical dictionary (CSV)
-├── src/
-│   └── arkhjalisme/
-│       ├── __init__.py
-│       ├── translator.py            # Dictionary-based EN -> Arkhjalisme translator
-│       └── __main__.py              # CLI entry point
-└── tests/
-    └── test_translator.py           # Stdlib unit tests
-```
-
-## Roadmap
-1. **Fill Conlang Docs & Lexicon:** Replace placeholders in `docs/` and populate `lexicon/lexicon.csv`.
-2. **Translator Upgrade:** Add morphological inflections / phrase rules in `src/arkhjalisme/translator.py`.
+- `docs/compendi_diccionari_corpus.md` — Complete *Compendi, Diccionari i Corpus* (`31,738` chars) covering VOS word order, phonetic voicing-based gender opposition, and Salta cultural/cosmological roots.
+- `docs/phonology.md`, `docs/orthography.md`, `docs/grammar.md`, `docs/history_and_worldbuilding.md`
+- `lexicon/lexicon.csv` — Structured vocabulary CSV.
+- `src/arkhjalisme/` — Python dictionary translator CLI.
+- `tests/test_translator.py` — Unit tests (`3/3` passing) + GitHub Actions CI.
 
 ## Usage & Tests
-
 ```powershell
-# Translate an English phrase using lexicon/lexicon.csv
 $env:PYTHONPATH = "src"
 python -m arkhjalisme "hello water"
-
-# Run unit tests (stdlib only)
 python -m unittest discover -s tests -v
 ```
-
-## License
-- **Source code (`src/`, `tests/`):** MIT License
-- **Constructed language documentation & lexicon (`docs/`, `lexicon/`):** CC BY-SA 4.0
