@@ -1,5 +1,7 @@
 # arkhjalisme
 
+[![CI](https://github.com/HipolitoB/arkhjalisme/actions/workflows/ci.yml/badge.svg)](https://github.com/HipolitoB/arkhjalisme/actions/workflows/ci.yml)
+
 ## About
 
 `arkhjalisme` is a constructed language repository containing complete linguistic documentation (`Compendi, Diccionari i Corpus`), a structured CSV lexicon, and a Python English-to-Arkhjalisme CLI translator.
