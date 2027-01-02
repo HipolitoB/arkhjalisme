@@ -19,12 +19,33 @@
 ```powershell
 $env:PYTHONPATH = "src"
 python -m arkhjalisme "hello water"
+python -m arkhjalisme --ipa "hello water"
+python -m arkhjalisme --from es "hola agua"
+python -m arkhjalisme --reverse "kalar maren"
+python -m arkhjalisme --lookup water
 python -m unittest discover -s tests -v
 ```
+
+### CLI Flags
+
+- `--from {en,es,arkh}` — Set source language (`en` default, `es` for Spanish-to-Arkhjalisme, `arkh` for reverse).
+- `--reverse` — Translate from Arkhjalisme back to English.
+- `--ipa` — Print IPA phonetic transcription alongside the translated text.
+- `--lookup WORD` — Search English, Spanish, or Arkhjalisme and print the full lexicon card (word, IPA, POS, English, Spanish, notes).
+- `--lexicon PATH` — Override the default `lexicon/lexicon.csv` path.
 
 ## Example Output
 
 ```text
-$ PYTHONPATH=src python -m arkhjalisme "hello water"
+$ PYTHONPATH=src python -m arkhjalisme --ipa "hello water"
 kalar maren
+IPA: /kaˈlaɾ/ /maˈɾɛn/
+
+$ PYTHONPATH=src python -m arkhjalisme --lookup agua
+Word: maren
+IPA: /maˈɾɛn/
+POS: noun
+English: water
+Spanish: agua
+Notes: EXAMPLE placeholder entry — replace with real word
 ```
