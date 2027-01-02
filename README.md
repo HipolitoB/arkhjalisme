@@ -21,3 +21,10 @@ $env:PYTHONPATH = "src"
 python -m arkhjalisme "hello water"
 python -m unittest discover -s tests -v
 ```
+
+## Example Output
+
+```text
+$ PYTHONPATH=src python -m arkhjalisme "hello water"
+kalar maren
+```
